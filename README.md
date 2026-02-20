@@ -1,16 +1,17 @@
-## Hi there 👋
+# Jorge Luis Compean-Aguirre
 
-<!--
-**jcompi/jcompi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist specialized in predictive modeling, machine learning, and geospatial data analysis.
 
-Here are some ideas to get you started:
+## Technical Skills
+- Python (Pandas, NumPy, Scikit-learn)
+- Machine Learning
+- Statistical Modeling
+- Geospatial Analysis (LiDAR)
+- Data Processing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+Building end-to-end data analysis and predictive modeling projects.
+
+## Contact
+- LinkedIn: (add link)
+- Email: j.compean.aguirre@gmail.com
