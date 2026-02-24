@@ -13,5 +13,4 @@ Data Scientist specialized in predictive modeling, machine learning, and geospat
 Building end-to-end data analysis and predictive modeling projects.
 
 ## Contact
-- LinkedIn: (add link)
 - Email: j.compean.aguirre@gmail.com
